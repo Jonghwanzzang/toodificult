@@ -14,3 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+<!-- docs:deployment:4d968411 -->
+## Deployment
+
+Roll out gradually and watch the logs before promoting a revision to every instance.
+
+- Roll out to one instance first and watch the error rate.
+<!-- /docs:deployment:4d968411 -->
